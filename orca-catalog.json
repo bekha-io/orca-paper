@@ -1,0 +1,40 @@
+{
+  "catalogVersion": 2,
+  "name": "Paper for Orca",
+  "owner": "bekha-io",
+  "plugins": [
+    {
+      "id": "bekha-io.paper-desktop",
+      "ownerId": 81781443,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/bekha-io/orca-paper.git",
+        "ref": "refs/tags/v1.0.0"
+      },
+      "description": "Warm light and dark palettes for the Orca desktop interface, chats and editor.",
+      "categories": [
+        "themes"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "1bc65c06239126b204f0ea9957e0e7f9b46c1f7d",
+          "contentHash": "540715b7b82f4a188f42eb22db89f896cf785a6da2c134fdff9f505448d6bbc3",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Paper",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Paper · Day"
+            },
+            {
+              "kind": "themes",
+              "name": "Paper · Night"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
