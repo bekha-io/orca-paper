@@ -1,0 +1,25 @@
+{
+  "manifestVersion": 2,
+  "id": "paper-desktop",
+  "name": "Paper",
+  "version": "1.0.0",
+  "description": "Warm paper, ink and clay. Light and dark themes for Orca, chats and editors.",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "paper-light",
+        "title": "Paper · Day",
+        "path": "themes/light.json"
+      },
+      {
+        "id": "paper-dark",
+        "title": "Paper · Night",
+        "path": "themes/dark.json"
+      }
+    ]
+  }
+}
